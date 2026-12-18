@@ -12,7 +12,7 @@
       "result_percent": -5.66,
       "assessment": "INCORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 32.67,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
@@ -32,7 +32,7 @@
       "result_percent": -1.01,
       "assessment": "NEUTRA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 253,
@@ -51,7 +51,7 @@
       "result_percent": -2.87,
       "assessment": "INCORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 13.55,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
@@ -71,7 +71,7 @@
       "result_percent": 8.87,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 68,
@@ -91,7 +91,7 @@
       "assessment": "INCORRETA",
       "trailing_active": false,
       "exit_price": 49.68,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 19,
@@ -111,7 +111,7 @@
       "assessment": "INCORRETA",
       "trailing_active": false,
       "exit_price": 45.04,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 21,
@@ -131,7 +131,7 @@
       "assessment": "INCORRETA",
       "trailing_active": false,
       "exit_price": 44.99,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 24,
@@ -151,7 +151,7 @@
       "assessment": "INCORRETA",
       "trailing_active": false,
       "exit_price": 50.25,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 21,
@@ -164,18 +164,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-09T21:03:10.654348+00:00",
       "entry_price": 7.61,
-      "current_price": 3.99,
+      "current_price": 4.23,
       "stop": 8.22,
       "target": 6.39,
-      "result_percent": 47.57,
+      "result_percent": 44.42,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 131,
-      "pnl_per_share": 3.62,
-      "financial_result": 474.22,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "pnl_per_share": 3.38,
+      "financial_result": 442.78,
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "VBBR3",
@@ -189,7 +189,7 @@
       "result_percent": -13.68,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 27,
@@ -209,7 +209,7 @@
       "assessment": "INCORRETA",
       "trailing_active": false,
       "exit_price": 7.69,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 140,
@@ -228,7 +228,7 @@
       "result_percent": 29.45,
       "assessment": "CORRETA",
       "trailing_active": true,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 117,
@@ -241,18 +241,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T16:25:20.954946+00:00",
       "entry_price": 36.73,
-      "current_price": 31.21,
+      "current_price": 31.55,
       "stop": 33.79,
       "target": 42.61,
-      "result_percent": -15.03,
+      "result_percent": -14.1,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 27,
-      "pnl_per_share": -5.52,
-      "financial_result": -149.04
+      "pnl_per_share": -5.18,
+      "financial_result": -139.86
     },
     {
       "ticker": "MULT3",
@@ -266,7 +266,7 @@
       "result_percent": -8.97,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 32,
@@ -279,18 +279,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T16:25:20.954946+00:00",
       "entry_price": 38.43,
-      "current_price": 35.11,
+      "current_price": 34.9,
       "stop": 35.36,
       "target": 44.58,
-      "result_percent": -8.64,
+      "result_percent": -9.19,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 26,
-      "pnl_per_share": -3.32,
-      "financial_result": -86.32
+      "pnl_per_share": -3.53,
+      "financial_result": -91.78
     },
     {
       "ticker": "BBSE3",
@@ -305,7 +305,7 @@
       "assessment": "INCORRETA",
       "trailing_active": false,
       "exit_price": 41.45,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 26,
@@ -325,7 +325,7 @@
       "assessment": "INCORRETA",
       "trailing_active": false,
       "exit_price": 24.78,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 43,
@@ -338,18 +338,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T17:24:18.970660+00:00",
       "entry_price": 28.53,
-      "current_price": 27.38,
+      "current_price": 27.17,
       "stop": 26.25,
       "target": 33.09,
-      "result_percent": -4.03,
+      "result_percent": -4.77,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 35,
-      "pnl_per_share": -1.15,
-      "financial_result": -40.25
+      "pnl_per_share": -1.36,
+      "financial_result": -47.6
     },
     {
       "ticker": "AXIA3",
@@ -357,18 +357,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T19:21:38.215228+00:00",
       "entry_price": 53.05,
-      "current_price": 48.15,
+      "current_price": 48.42,
       "stop": 49.73,
       "target": 59.69,
-      "result_percent": -9.24,
+      "result_percent": -8.73,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 18,
-      "pnl_per_share": -4.9,
-      "financial_result": -88.2
+      "pnl_per_share": -4.63,
+      "financial_result": -83.34
     },
     {
       "ticker": "VALE3",
@@ -383,7 +383,7 @@
       "assessment": "INCORRETA",
       "trailing_active": false,
       "exit_price": 77.12,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 14,
@@ -396,18 +396,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T21:03:08.751599+00:00",
       "entry_price": 46.0,
-      "current_price": 42.39,
+      "current_price": 42.03,
       "stop": 44.48,
       "target": 49.05,
-      "result_percent": -7.85,
+      "result_percent": -8.63,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 21,
-      "pnl_per_share": -3.61,
-      "financial_result": -75.81,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "pnl_per_share": -3.97,
+      "financial_result": -83.37,
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "PETR4",
@@ -421,7 +421,7 @@
       "result_percent": -15.96,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 20,
@@ -440,7 +440,7 @@
       "result_percent": -4.49,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 64,
@@ -453,18 +453,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-11T17:24:07.984905+00:00",
       "entry_price": 25.11,
-      "current_price": 20.52,
+      "current_price": 19.94,
       "stop": 23.78,
       "target": 27.77,
-      "result_percent": -18.28,
+      "result_percent": -20.59,
       "assessment": "CORRETA",
       "trailing_active": false,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 39,
-      "pnl_per_share": -4.59,
-      "financial_result": -179.01
+      "pnl_per_share": -5.17,
+      "financial_result": -201.63
     },
     {
       "ticker": "VALE3",
@@ -483,7 +483,7 @@
       "quantity_reference": 12,
       "pnl_per_share": -23.21,
       "financial_result": -278.52,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "PRIO3",
@@ -502,7 +502,7 @@
       "quantity_reference": 15,
       "pnl_per_share": -8.84,
       "financial_result": -132.6,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "TOTS3",
@@ -510,18 +510,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-11T21:02:38.127420+00:00",
       "entry_price": 33.0,
-      "current_price": 31.44,
+      "current_price": 31.56,
       "stop": 30.36,
       "target": 38.28,
-      "result_percent": -4.73,
+      "result_percent": -4.36,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 30,
-      "pnl_per_share": -1.56,
-      "financial_result": -46.8,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "pnl_per_share": -1.44,
+      "financial_result": -43.2,
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "CSMG3",
@@ -540,7 +540,7 @@
       "quantity_reference": 17,
       "pnl_per_share": -2.37,
       "financial_result": -40.29,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "POMO4",
@@ -548,18 +548,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-11T21:02:38.127420+00:00",
       "entry_price": 4.58,
-      "current_price": 3.05,
+      "current_price": 3.04,
       "stop": 4.95,
       "target": 3.85,
-      "result_percent": 33.41,
+      "result_percent": 33.62,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 218,
-      "pnl_per_share": 1.53,
-      "financial_result": 333.54,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "pnl_per_share": 1.54,
+      "financial_result": 335.72,
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "LREN3",
@@ -567,18 +567,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-11T21:02:38.127420+00:00",
       "entry_price": 11.45,
-      "current_price": 8.9,
+      "current_price": 8.95,
       "stop": 12.37,
       "target": 9.62,
-      "result_percent": 22.27,
+      "result_percent": 21.83,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 87,
-      "pnl_per_share": 2.55,
-      "financial_result": 221.85,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "pnl_per_share": 2.5,
+      "financial_result": 217.5,
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "VIVT3",
@@ -597,7 +597,7 @@
       "quantity_reference": 32,
       "pnl_per_share": -4.84,
       "financial_result": -154.88,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "SAPR11",
@@ -605,19 +605,19 @@
       "status": "ABERTA",
       "opened_at": "2026-09-14T20:00:00+00:00",
       "entry_price": 34.74,
-      "current_price": 32.68,
+      "current_price": 33.94,
       "stop": 33.39,
       "target": 37.45,
-      "result_percent": -5.93,
-      "pnl_per_share": -2.06,
+      "result_percent": -2.3,
+      "pnl_per_share": -0.8,
       "quantity_reference": 28,
-      "financial_result": -57.68,
+      "financial_result": -22.4,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789084800,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "COGN3",
@@ -637,7 +637,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789084800,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 2.23,
       "closed_at": "2026-09-18T13:00:00+00:00"
     },
@@ -659,7 +659,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789084800,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 3.7,
       "closed_at": "2026-09-17T15:00:00+00:00"
     },
@@ -681,7 +681,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789344000,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 37.24,
       "closed_at": "2026-10-26T13:00:00+00:00"
     },
@@ -703,7 +703,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789344000,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 17.93,
       "closed_at": "2026-10-05T13:00:00+00:00"
     },
@@ -725,7 +725,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1773100800,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "IGTI11",
@@ -745,7 +745,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789430400,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 27.23,
       "closed_at": "2026-09-28T19:00:00+00:00"
     },
@@ -767,7 +767,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789430400,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 28.11,
       "closed_at": "2026-09-25T13:00:00+00:00"
     },
@@ -789,7 +789,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789430400,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 9.77,
       "closed_at": "2026-12-01T19:00:00+00:00"
     },
@@ -811,7 +811,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789430400,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 30.55,
       "closed_at": "2026-09-30T19:00:00+00:00"
     },
@@ -833,7 +833,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789516800,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 26.55,
       "closed_at": "2026-10-26T19:00:00+00:00"
     },
@@ -855,7 +855,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789603200,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 11.54,
       "closed_at": "2026-11-05T19:00:00+00:00"
     },
@@ -877,7 +877,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789603200,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 18.17,
       "closed_at": "2026-09-29T14:00:00+00:00"
     },
@@ -899,7 +899,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789603200,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 11.45,
       "closed_at": "2026-10-26T14:00:00+00:00"
     },
@@ -921,7 +921,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789689600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 58.59,
       "closed_at": "2026-09-30T19:00:00+00:00"
     },
@@ -943,7 +943,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789689600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 38.8,
       "closed_at": "2026-09-25T19:00:00+00:00"
     },
@@ -965,7 +965,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789689600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 17.11,
       "closed_at": "2026-11-12T19:00:00+00:00"
     },
@@ -987,7 +987,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789948800,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 7.36,
       "closed_at": "2026-10-02T17:00:00+00:00"
     },
@@ -1009,7 +1009,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789948800,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 49.19,
       "closed_at": "2026-10-02T18:00:00+00:00"
     },
@@ -1031,7 +1031,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1789948800,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 4.31,
       "closed_at": "2026-09-25T19:00:00+00:00"
     },
@@ -1053,7 +1053,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1790121600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 8.57,
       "closed_at": "2026-09-28T15:00:00+00:00"
     },
@@ -1075,7 +1075,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1790121600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 51.47,
       "closed_at": "2026-10-26T13:00:00+00:00"
     },
@@ -1097,7 +1097,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1790294400,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 9.99,
       "closed_at": "2026-09-30T13:00:00+00:00"
     },
@@ -1119,7 +1119,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1791158400,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "KLBN11",
@@ -1139,7 +1139,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1791244800,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 18.95,
       "closed_at": "2026-10-26T13:00:00+00:00"
     },
@@ -1161,7 +1161,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1791849600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 44.51,
       "closed_at": "2026-10-26T13:00:00+00:00"
     },
@@ -1183,7 +1183,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1791849600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 30.09,
       "closed_at": "2026-10-26T13:00:00+00:00"
     },
@@ -1207,7 +1207,7 @@
       "daily_thesis_date": 1792627200,
       "exit_price": 48.54,
       "closed_at": "2026-10-26T13:00:00+00:00",
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "CSNA3",
@@ -1227,7 +1227,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1792627200,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 4.37,
       "closed_at": "2026-10-27T13:00:00+00:00"
     },
@@ -1249,7 +1249,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1792713600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 6.84,
       "closed_at": "2026-10-29T19:00:00+00:00"
     },
@@ -1271,7 +1271,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1792713600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 7.25,
       "closed_at": "2026-11-19T19:00:00+00:00"
     },
@@ -1293,7 +1293,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1794355200,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 16.49,
       "closed_at": "2026-11-30T19:00:00+00:00"
     },
@@ -1315,7 +1315,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1794441600,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     },
     {
       "ticker": "SUZB3",
@@ -1335,7 +1335,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1795392000,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 53.78,
       "closed_at": "2026-11-26T13:00:00+00:00"
     },
@@ -1357,7 +1357,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1795478400,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 47.37,
       "closed_at": "2026-12-11T16:00:00+00:00"
     },
@@ -1379,7 +1379,7 @@
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1795651200,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00",
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00",
       "exit_price": 15.82,
       "closed_at": "2026-12-01T19:00:00+00:00"
     },
@@ -1389,19 +1389,19 @@
       "status": "ABERTA",
       "opened_at": "2026-12-10T20:00:00+00:00",
       "entry_price": 19.22,
-      "current_price": 19.52,
+      "current_price": 19.1,
       "stop": 18.28,
       "target": 21.1,
-      "result_percent": 1.56,
-      "pnl_per_share": 0.3,
+      "result_percent": -0.62,
+      "pnl_per_share": -0.12,
       "quantity_reference": 52,
-      "financial_result": 15.6,
+      "financial_result": -6.24,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v2",
       "confirmation_bars": 2,
       "daily_thesis_date": 1796774400,
-      "last_review_at": "2026-12-18T00:00:57.163729+00:00"
+      "last_review_at": "2026-12-18T23:59:42.138738+00:00"
     }
   ],
   "reviews": [
@@ -6906,16 +6906,16 @@
       "method_version": "v2"
     }
   ],
-  "updated_at": "2026-12-18T22:50:13.551949+00:00",
+  "updated_at": "2026-12-18T23:59:42.138738+00:00",
   "review_time": "18:00 America/Sao_Paulo",
   "disclaimer": "Simulação com capital de referência de R$ 1.000 por operação; sem custos, impostos ou slippage. Não representa operação executada nem garantia de resultado.",
   "candidates": {
-    "PRIO3": {
-      "side": "VENDA",
+    "CMIG4": {
+      "side": "COMPRA",
       "confirmations": 1,
-      "first_seen": "2026-12-18T22:50:13.551949+00:00",
+      "first_seen": "2026-12-18T23:59:42.138738+00:00",
       "last_bar": 1797624000,
-      "last_seen": "2026-12-18T22:50:13.551949+00:00"
+      "last_seen": "2026-12-18T23:59:42.138738+00:00"
     }
   },
   "signal_log": [
@@ -10185,6 +10185,17 @@
       "buy_strength": 16,
       "sell_strength": 85,
       "daily_thesis_date": 1797379200
+    },
+    {
+      "key": "CMIG4:COMPRA:1797624000",
+      "ticker": "CMIG4",
+      "side": "COMPRA",
+      "bar_time": 1797624000,
+      "observed_at": "2026-12-18T23:59:42.138738+00:00",
+      "price": 11.22,
+      "buy_strength": 78,
+      "sell_strength": 0,
+      "daily_thesis_date": 1797552000
     }
   ],
   "performance": {
@@ -10194,7 +10205,7 @@
     "correct": 13,
     "incorrect": 16,
     "realized_result": 142.02,
-    "open_result": 59.94,
+    "open_result": 73.38,
     "legacy_operations": 31
   },
   "methodology": "v2: tese diária congelada, dois candles horários consecutivos e cooldown de 72 horas"
