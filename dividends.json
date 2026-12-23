@@ -1,23 +1,19 @@
 {
-  "updated_at": "2026-12-18T23:59:42.136192+00:00",
+  "updated_at": "2026-12-23T00:52:53.785272+00:00",
   "items": [
     {
       "ticker": "ALOS3",
       "company": "ALLOS",
-      "price": 27.17,
-      "amount_per_share_12m": 3.5053,
-      "yield_12m": 12.9,
+      "price": 26.98,
+      "amount_per_share_12m": 3.5048,
+      "yield_12m": 12.99,
       "cadence": "bimestral",
       "payments_12m": 12,
       "last_payment": {
-        "date": "2026-11-23",
-        "amount": 0.291919
+        "date": "2026-12-21",
+        "amount": 0.291923
       },
       "history": [
-        {
-          "date": "2025-04-23",
-          "amount": 0.101692
-        },
         {
           "date": "2025-05-23",
           "amount": 0.101521
@@ -93,6 +89,10 @@
         {
           "date": "2026-11-23",
           "amount": 0.291919
+        },
+        {
+          "date": "2026-12-21",
+          "amount": 0.291923
         }
       ],
       "source": "Yahoo Finance — eventos de dividendos"
@@ -100,9 +100,9 @@
     {
       "ticker": "BBSE3",
       "company": "BBSEGURIDADE",
-      "price": 35.85,
+      "price": 35.82,
       "amount_per_share_12m": 4.5901,
-      "yield_12m": 12.8,
+      "yield_12m": 12.81,
       "cadence": "semestral",
       "payments_12m": 2,
       "last_payment": {
@@ -154,170 +154,18 @@
       "source": "Yahoo Finance — eventos de dividendos"
     },
     {
-      "ticker": "MOVI3",
-      "company": "MOVIDA",
-      "price": 5.95,
-      "amount_per_share_12m": 0.7339,
-      "yield_12m": 12.33,
-      "cadence": "semestral",
-      "payments_12m": 1,
-      "last_payment": {
-        "date": "2025-12-22",
-        "amount": 0.73387
-      },
-      "history": [
-        {
-          "date": "2021-12-30",
-          "amount": 0.122374
-        },
-        {
-          "date": "2022-03-31",
-          "amount": 0.145877
-        },
-        {
-          "date": "2022-05-05",
-          "amount": 0.828564
-        },
-        {
-          "date": "2022-07-01",
-          "amount": 0.143044
-        },
-        {
-          "date": "2022-10-03",
-          "amount": 0.148416
-        },
-        {
-          "date": "2022-12-27",
-          "amount": 0.148171
-        },
-        {
-          "date": "2023-05-04",
-          "amount": 0.117888
-        },
-        {
-          "date": "2024-12-30",
-          "amount": 0.150031
-        },
-        {
-          "date": "2025-05-02",
-          "amount": 0.023351
-        },
-        {
-          "date": "2025-12-22",
-          "amount": 0.73387
-        }
-      ],
-      "source": "Yahoo Finance — eventos de dividendos"
-    },
-    {
-      "ticker": "RDOR3",
-      "company": "REDE D OR",
-      "price": 36.15,
-      "amount_per_share_12m": 4.3923,
-      "yield_12m": 12.15,
-      "cadence": "trimestral",
-      "payments_12m": 5,
-      "last_payment": {
-        "date": "2026-12-18",
-        "amount": 0.184572
-      },
-      "history": [
-        {
-          "date": "2021-12-20",
-          "amount": 0.094389
-        },
-        {
-          "date": "2022-04-01",
-          "amount": 0.196932
-        },
-        {
-          "date": "2022-07-07",
-          "amount": 0.111132
-        },
-        {
-          "date": "2022-09-22",
-          "amount": 0.115504
-        },
-        {
-          "date": "2022-12-20",
-          "amount": 0.080205
-        },
-        {
-          "date": "2023-10-17",
-          "amount": 0.184638
-        },
-        {
-          "date": "2023-12-19",
-          "amount": 0.184639
-        },
-        {
-          "date": "2024-03-27",
-          "amount": 0.133031
-        },
-        {
-          "date": "2024-07-01",
-          "amount": 0.155994
-        },
-        {
-          "date": "2024-09-27",
-          "amount": 0.156105
-        },
-        {
-          "date": "2024-12-19",
-          "amount": 0.202583
-        },
-        {
-          "date": "2025-03-27",
-          "amount": 0.181072
-        },
-        {
-          "date": "2025-06-17",
-          "amount": 0.20392
-        },
-        {
-          "date": "2025-09-24",
-          "amount": 0.226578
-        },
-        {
-          "date": "2025-12-19",
-          "amount": 3.681114
-        },
-        {
-          "date": "2026-03-27",
-          "amount": 0.159148
-        },
-        {
-          "date": "2026-06-26",
-          "amount": 0.183353
-        },
-        {
-          "date": "2026-09-25",
-          "amount": 0.184109
-        },
-        {
-          "date": "2026-12-18",
-          "amount": 0.184572
-        }
-      ],
-      "source": "Yahoo Finance — eventos de dividendos"
-    },
-    {
       "ticker": "PETR4",
       "company": "PETROBRAS",
-      "price": 40.69,
-      "amount_per_share_12m": 4.8747,
-      "yield_12m": 11.98,
-      "cadence": "trimestral",
+      "price": 40.8,
+      "amount_per_share_12m": 5.1099,
+      "yield_12m": 12.52,
+      "cadence": "bimestral",
       "payments_12m": 5,
       "last_payment": {
-        "date": "2026-12-08",
-        "amount": 1.210359
+        "date": "2026-12-22",
+        "amount": 1.187328
       },
       "history": [
-        {
-          "date": "2022-08-12",
-          "amount": 6.732003
-        },
         {
           "date": "2022-11-22",
           "amount": 1.748708
@@ -393,58 +241,10 @@
         {
           "date": "2026-12-08",
           "amount": 1.210359
-        }
-      ],
-      "source": "Yahoo Finance — eventos de dividendos"
-    },
-    {
-      "ticker": "AZZA3",
-      "company": "AZZAS 2154",
-      "price": 13.9,
-      "amount_per_share_12m": 1.5847,
-      "yield_12m": 11.4,
-      "cadence": "semestral",
-      "payments_12m": 1,
-      "last_payment": {
-        "date": "2025-12-22",
-        "amount": 1.584744
-      },
-      "history": [
-        {
-          "date": "2022-05-02",
-          "amount": 0.455559
         },
         {
-          "date": "2022-07-04",
-          "amount": 0.634895
-        },
-        {
-          "date": "2022-12-19",
-          "amount": 0.745175
-        },
-        {
-          "date": "2023-07-03",
-          "amount": 0.84977
-        },
-        {
-          "date": "2023-11-13",
-          "amount": 1.082697
-        },
-        {
-          "date": "2024-07-11",
-          "amount": 0.540743
-        },
-        {
-          "date": "2024-12-09",
-          "amount": 0.575146
-        },
-        {
-          "date": "2025-11-24",
-          "amount": 0.891458
-        },
-        {
-          "date": "2025-12-22",
-          "amount": 1.584744
+          "date": "2026-12-22",
+          "amount": 1.187328
         }
       ],
       "source": "Yahoo Finance — eventos de dividendos"
@@ -452,20 +252,16 @@
     {
       "ticker": "PETR3",
       "company": "PETROBRAS",
-      "price": 45.86,
-      "amount_per_share_12m": 4.8747,
-      "yield_12m": 10.63,
-      "cadence": "trimestral",
+      "price": 46.25,
+      "amount_per_share_12m": 5.1099,
+      "yield_12m": 11.05,
+      "cadence": "bimestral",
       "payments_12m": 5,
       "last_payment": {
-        "date": "2026-12-08",
-        "amount": 1.210359
+        "date": "2026-12-22",
+        "amount": 1.187328
       },
       "history": [
-        {
-          "date": "2022-08-12",
-          "amount": 6.732003
-        },
         {
           "date": "2022-11-22",
           "amount": 3.3489
@@ -541,6 +337,98 @@
         {
           "date": "2026-12-08",
           "amount": 1.210359
+        },
+        {
+          "date": "2026-12-22",
+          "amount": 1.187328
+        }
+      ],
+      "source": "Yahoo Finance — eventos de dividendos"
+    },
+    {
+      "ticker": "TEND3",
+      "company": "TENDA",
+      "price": 15.72,
+      "amount_per_share_12m": 1.4615,
+      "yield_12m": 9.3,
+      "cadence": "anual",
+      "payments_12m": 2,
+      "last_payment": {
+        "date": "2026-08-14",
+        "amount": 0.636329
+      },
+      "history": [
+        {
+          "date": "2024-12-09",
+          "amount": 0.170623
+        },
+        {
+          "date": "2025-08-08",
+          "amount": 0.407903
+        },
+        {
+          "date": "2025-12-26",
+          "amount": 0.825206
+        },
+        {
+          "date": "2026-08-14",
+          "amount": 0.636329
+        }
+      ],
+      "source": "Yahoo Finance — eventos de dividendos"
+    },
+    {
+      "ticker": "CPLE3",
+      "company": "COPEL",
+      "price": 15.06,
+      "amount_per_share_12m": 1.3559,
+      "yield_12m": 9.0,
+      "cadence": "semestral",
+      "payments_12m": 3,
+      "last_payment": {
+        "date": "2026-12-01",
+        "amount": 0.293254
+      },
+      "history": [
+        {
+          "date": "2022-01-03",
+          "amount": 0.097485
+        },
+        {
+          "date": "2022-05-02",
+          "amount": 0.47117
+        },
+        {
+          "date": "2022-11-22",
+          "amount": 0.33393
+        },
+        {
+          "date": "2023-10-02",
+          "amount": 0.304025
+        },
+        {
+          "date": "2024-04-23",
+          "amount": 0.041541
+        },
+        {
+          "date": "2024-10-01",
+          "amount": 0.153952
+        },
+        {
+          "date": "2024-12-12",
+          "amount": 0.190412
+        },
+        {
+          "date": "2026-01-02",
+          "amount": 0.824896
+        },
+        {
+          "date": "2026-04-30",
+          "amount": 0.237703
+        },
+        {
+          "date": "2026-12-01",
+          "amount": 0.293254
         }
       ],
       "source": "Yahoo Finance — eventos de dividendos"
@@ -548,11 +436,11 @@
     {
       "ticker": "CMIG4",
       "company": "CEMIG",
-      "price": 11.22,
-      "amount_per_share_12m": 1.1394,
-      "yield_12m": 10.15,
+      "price": 11.04,
+      "amount_per_share_12m": 0.9935,
+      "yield_12m": 9.0,
       "cadence": "bimestral",
-      "payments_12m": 6,
+      "payments_12m": 5,
       "last_payment": {
         "date": "2026-09-23",
         "amount": 0.069913
@@ -642,99 +530,11 @@
       "source": "Yahoo Finance — eventos de dividendos"
     },
     {
-      "ticker": "TEND3",
-      "company": "TENDA",
-      "price": 15.8,
-      "amount_per_share_12m": 1.4615,
-      "yield_12m": 9.25,
-      "cadence": "anual",
-      "payments_12m": 2,
-      "last_payment": {
-        "date": "2026-08-14",
-        "amount": 0.636329
-      },
-      "history": [
-        {
-          "date": "2024-12-09",
-          "amount": 0.170623
-        },
-        {
-          "date": "2025-08-08",
-          "amount": 0.407903
-        },
-        {
-          "date": "2025-12-26",
-          "amount": 0.825206
-        },
-        {
-          "date": "2026-08-14",
-          "amount": 0.636329
-        }
-      ],
-      "source": "Yahoo Finance — eventos de dividendos"
-    },
-    {
-      "ticker": "CPLE3",
-      "company": "COPEL",
-      "price": 14.88,
-      "amount_per_share_12m": 1.3559,
-      "yield_12m": 9.11,
-      "cadence": "semestral",
-      "payments_12m": 3,
-      "last_payment": {
-        "date": "2026-12-01",
-        "amount": 0.293254
-      },
-      "history": [
-        {
-          "date": "2022-01-03",
-          "amount": 0.097485
-        },
-        {
-          "date": "2022-05-02",
-          "amount": 0.47117
-        },
-        {
-          "date": "2022-11-22",
-          "amount": 0.33393
-        },
-        {
-          "date": "2023-10-02",
-          "amount": 0.304025
-        },
-        {
-          "date": "2024-04-23",
-          "amount": 0.041541
-        },
-        {
-          "date": "2024-10-01",
-          "amount": 0.153952
-        },
-        {
-          "date": "2024-12-12",
-          "amount": 0.190412
-        },
-        {
-          "date": "2026-01-02",
-          "amount": 0.824896
-        },
-        {
-          "date": "2026-04-30",
-          "amount": 0.237703
-        },
-        {
-          "date": "2026-12-01",
-          "amount": 0.293254
-        }
-      ],
-      "source": "Yahoo Finance — eventos de dividendos"
-    },
-    {
       "ticker": "CPFE3",
       "company": "CPFL ENERGIA",
-      "price": 42.03,
+      "price": 41.76,
       "amount_per_share_12m": 3.7315,
-      "yield_12m": 8.88,
+      "yield_12m": 8.94,
       "cadence": "anual",
       "payments_12m": 1,
       "last_payment": {
@@ -764,9 +564,9 @@
     {
       "ticker": "PSSA3",
       "company": "PORTO SEGURO",
-      "price": 39.94,
+      "price": 40.07,
       "amount_per_share_12m": 3.5303,
-      "yield_12m": 8.84,
+      "yield_12m": 8.81,
       "cadence": "trimestral",
       "payments_12m": 6,
       "last_payment": {
@@ -852,9 +652,9 @@
     {
       "ticker": "CURY3",
       "company": "CURY S/A",
-      "price": 26.52,
+      "price": 26.45,
       "amount_per_share_12m": 2.2399,
-      "yield_12m": 8.45,
+      "yield_12m": 8.47,
       "cadence": "trimestral",
       "payments_12m": 4,
       "last_payment": {
@@ -936,9 +736,9 @@
     {
       "ticker": "SANB11",
       "company": "SANTANDER BR",
-      "price": 26.03,
+      "price": 26.98,
       "amount_per_share_12m": 2.1724,
-      "yield_12m": 8.35,
+      "yield_12m": 8.05,
       "cadence": "trimestral",
       "payments_12m": 5,
       "last_payment": {
@@ -1032,9 +832,9 @@
     {
       "ticker": "TAEE11",
       "company": "TAESA",
-      "price": 38.35,
+      "price": 38.87,
       "amount_per_share_12m": 3.1242,
-      "yield_12m": 8.15,
+      "yield_12m": 8.04,
       "cadence": "trimestral",
       "payments_12m": 4,
       "last_payment": {
@@ -1121,6 +921,222 @@
         {
           "date": "2026-11-17",
           "amount": 1.056108
+        }
+      ],
+      "source": "Yahoo Finance — eventos de dividendos"
+    },
+    {
+      "ticker": "ISAE4",
+      "company": "ISA ENERGIA",
+      "price": 25.94,
+      "amount_per_share_12m": 2.045,
+      "yield_12m": 7.88,
+      "cadence": "trimestral",
+      "payments_12m": 10,
+      "last_payment": {
+        "date": "2026-12-11",
+        "amount": 0.302575
+      },
+      "history": [
+        {
+          "date": "2021-12-23",
+          "amount": 0.173896
+        },
+        {
+          "date": "2022-12-27",
+          "amount": 1.062404
+        },
+        {
+          "date": "2023-12-14",
+          "amount": 2.204083
+        },
+        {
+          "date": "2025-01-10",
+          "amount": 0.786945
+        },
+        {
+          "date": "2025-02-12",
+          "amount": 0.786945
+        },
+        {
+          "date": "2025-03-12",
+          "amount": 0.786945
+        },
+        {
+          "date": "2025-10-31",
+          "amount": 0.224999
+        },
+        {
+          "date": "2025-11-25",
+          "amount": 0.224999
+        },
+        {
+          "date": "2025-12-18",
+          "amount": 0.224999
+        },
+        {
+          "date": "2025-12-30",
+          "amount": 0.250553
+        },
+        {
+          "date": "2026-01-30",
+          "amount": 0.250553
+        },
+        {
+          "date": "2026-02-27",
+          "amount": 0.250553
+        },
+        {
+          "date": "2026-03-13",
+          "amount": 0.141311
+        },
+        {
+          "date": "2026-04-06",
+          "amount": 0.141311
+        },
+        {
+          "date": "2026-04-20",
+          "amount": 0.141311
+        },
+        {
+          "date": "2026-10-09",
+          "amount": 0.188959
+        },
+        {
+          "date": "2026-11-10",
+          "amount": 0.188959
+        },
+        {
+          "date": "2026-11-26",
+          "amount": 0.188959
+        },
+        {
+          "date": "2026-12-11",
+          "amount": 0.302575
+        }
+      ],
+      "source": "Yahoo Finance — eventos de dividendos"
+    },
+    {
+      "ticker": "LREN3",
+      "company": "LOJAS RENNER",
+      "price": 8.8,
+      "amount_per_share_12m": 0.6927,
+      "yield_12m": 7.87,
+      "cadence": "trimestral",
+      "payments_12m": 3,
+      "last_payment": {
+        "date": "2026-09-23",
+        "amount": 0.240666
+      },
+      "history": [
+        {
+          "date": "2021-12-22",
+          "amount": 0.117183
+        },
+        {
+          "date": "2022-03-23",
+          "amount": 0.130827
+        },
+        {
+          "date": "2022-06-29",
+          "amount": 0.149261
+        },
+        {
+          "date": "2022-09-28",
+          "amount": 0.158778
+        },
+        {
+          "date": "2022-12-23",
+          "amount": 0.167317
+        },
+        {
+          "date": "2023-03-22",
+          "amount": 0.165752
+        },
+        {
+          "date": "2023-06-28",
+          "amount": 0.163797
+        },
+        {
+          "date": "2023-09-27",
+          "amount": 0.163355
+        },
+        {
+          "date": "2023-12-21",
+          "amount": 0.155949
+        },
+        {
+          "date": "2024-03-20",
+          "amount": 0.136627
+        },
+        {
+          "date": "2024-06-26",
+          "amount": 0.141745
+        },
+        {
+          "date": "2024-09-25",
+          "amount": 0.153418
+        },
+        {
+          "date": "2024-12-27",
+          "amount": 0.170621
+        },
+        {
+          "date": "2025-03-26",
+          "amount": 0.187752
+        },
+        {
+          "date": "2025-07-03",
+          "amount": 0.203027
+        },
+        {
+          "date": "2025-09-24",
+          "amount": 0.219727
+        },
+        {
+          "date": "2025-12-12",
+          "amount": 0.227784
+        },
+        {
+          "date": "2026-03-25",
+          "amount": 0.222698
+        },
+        {
+          "date": "2026-06-24",
+          "amount": 0.229299
+        },
+        {
+          "date": "2026-09-23",
+          "amount": 0.240666
+        }
+      ],
+      "source": "Yahoo Finance — eventos de dividendos"
+    },
+    {
+      "ticker": "COGN3",
+      "company": "COGNA ON",
+      "price": 1.73,
+      "amount_per_share_12m": 0.129,
+      "yield_12m": 7.46,
+      "cadence": "semestral",
+      "payments_12m": 2,
+      "last_payment": {
+        "date": "2026-04-28",
+        "amount": 0.014297
+      },
+      "history": [
+        {
+          "date": "2025-04-29",
+          "amount": 0.060655
+        },
+        {
+          "date": "2025-12-26",
+          "amount": 0.114734
+        },
+        {
+          "date": "2026-04-28",
+          "amount": 0.014297
         }
       ],
       "source": "Yahoo Finance — eventos de dividendos"
