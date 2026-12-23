@@ -183,18 +183,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T13:25:00.618476+00:00",
       "entry_price": 36.99,
-      "current_price": 32.1,
+      "current_price": 32.04,
       "stop": 34.03,
       "target": 42.91,
-      "result_percent": -13.22,
+      "result_percent": -13.38,
       "assessment": "CORRETA",
       "trailing_active": false,
       "last_review_at": "2026-12-23T00:52:53.787553+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 27,
-      "pnl_per_share": -4.89,
-      "financial_result": -132.03
+      "pnl_per_share": -4.95,
+      "financial_result": -133.65
     },
     {
       "ticker": "USIM5",
@@ -241,18 +241,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T16:25:20.954946+00:00",
       "entry_price": 36.73,
-      "current_price": 32.28,
+      "current_price": 31.68,
       "stop": 33.79,
       "target": 42.61,
-      "result_percent": -12.12,
+      "result_percent": -13.75,
       "assessment": "CORRETA",
       "trailing_active": false,
       "last_review_at": "2026-12-23T00:52:53.787553+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 27,
-      "pnl_per_share": -4.45,
-      "financial_result": -120.15
+      "pnl_per_share": -5.05,
+      "financial_result": -136.35
     },
     {
       "ticker": "MULT3",
@@ -260,18 +260,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T16:25:20.954946+00:00",
       "entry_price": 30.34,
-      "current_price": 27.75,
+      "current_price": 28.35,
       "stop": 27.91,
       "target": 35.19,
-      "result_percent": -8.54,
+      "result_percent": -6.56,
       "assessment": "CORRETA",
       "trailing_active": false,
       "last_review_at": "2026-12-23T00:52:53.787553+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 32,
-      "pnl_per_share": -2.59,
-      "financial_result": -82.88
+      "pnl_per_share": -1.99,
+      "financial_result": -63.68
     },
     {
       "ticker": "EQTL3",
@@ -357,18 +357,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T19:21:38.215228+00:00",
       "entry_price": 53.05,
-      "current_price": 49.1,
+      "current_price": 49.59,
       "stop": 49.73,
       "target": 59.69,
-      "result_percent": -7.45,
+      "result_percent": -6.52,
       "assessment": "CORRETA",
       "trailing_active": false,
       "last_review_at": "2026-12-23T00:52:53.787553+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 18,
-      "pnl_per_share": -3.95,
-      "financial_result": -71.1
+      "pnl_per_share": -3.46,
+      "financial_result": -62.28
     },
     {
       "ticker": "VALE3",
@@ -415,18 +415,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T21:03:08.751599+00:00",
       "entry_price": 48.42,
-      "current_price": 40.8,
+      "current_price": 40.88,
       "stop": 46.41,
       "target": 52.45,
-      "result_percent": -15.74,
+      "result_percent": -15.57,
       "assessment": "CORRETA",
       "trailing_active": false,
       "last_review_at": "2026-12-23T00:52:53.787553+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 20,
-      "pnl_per_share": -7.62,
-      "financial_result": -152.4
+      "pnl_per_share": -7.54,
+      "financial_result": -150.8
     },
     {
       "ticker": "ABEV3",
@@ -434,18 +434,18 @@
       "status": "ABERTA",
       "opened_at": "2026-09-10T21:03:08.751599+00:00",
       "entry_price": 15.58,
-      "current_price": 14.89,
+      "current_price": 14.95,
       "stop": 15.19,
       "target": 16.36,
-      "result_percent": -4.43,
+      "result_percent": -4.04,
       "assessment": "CORRETA",
       "trailing_active": false,
       "last_review_at": "2026-12-23T00:52:53.787553+00:00",
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 64,
-      "pnl_per_share": -0.69,
-      "financial_result": -44.16
+      "pnl_per_share": -0.63,
+      "financial_result": -40.32
     },
     {
       "ticker": "CYRE3",
@@ -491,17 +491,17 @@
       "status": "ABERTA",
       "opened_at": "2026-09-11T21:02:38.127420+00:00",
       "entry_price": 64.19,
-      "current_price": 56.75,
+      "current_price": 56.3,
       "stop": 59.05,
       "target": 74.46,
-      "result_percent": -11.59,
+      "result_percent": -12.29,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 15,
-      "pnl_per_share": -7.44,
-      "financial_result": -111.6,
+      "pnl_per_share": -7.89,
+      "financial_result": -118.35,
       "last_review_at": "2026-12-23T00:52:53.787553+00:00"
     },
     {
@@ -567,17 +567,17 @@
       "status": "ABERTA",
       "opened_at": "2026-09-11T21:02:38.127420+00:00",
       "entry_price": 11.45,
-      "current_price": 8.8,
+      "current_price": 8.57,
       "stop": 12.37,
       "target": 9.62,
-      "result_percent": 23.14,
+      "result_percent": 25.15,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 87,
-      "pnl_per_share": 2.65,
-      "financial_result": 230.55,
+      "pnl_per_share": 2.88,
+      "financial_result": 250.56,
       "last_review_at": "2026-12-23T00:52:53.787553+00:00"
     },
     {
@@ -586,17 +586,17 @@
       "status": "ABERTA",
       "opened_at": "2026-09-11T21:02:38.127420+00:00",
       "entry_price": 30.46,
-      "current_price": 35.89,
+      "current_price": 36.01,
       "stop": 32.9,
       "target": 25.59,
-      "result_percent": -17.83,
+      "result_percent": -18.22,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v1-legado",
       "audit_status": "NÃO AUDITÁVEL — regra antiga usava candle diário completo",
       "quantity_reference": 32,
-      "pnl_per_share": -5.43,
-      "financial_result": -173.76,
+      "pnl_per_share": -5.55,
+      "financial_result": -177.6,
       "last_review_at": "2026-12-23T00:52:53.787553+00:00"
     },
     {
@@ -1389,13 +1389,13 @@
       "status": "ABERTA",
       "opened_at": "2026-12-10T20:00:00+00:00",
       "entry_price": 19.22,
-      "current_price": 19.66,
+      "current_price": 19.78,
       "stop": 18.28,
       "target": 21.1,
-      "result_percent": 2.29,
-      "pnl_per_share": 0.44,
+      "result_percent": 2.91,
+      "pnl_per_share": 0.56,
       "quantity_reference": 52,
-      "financial_result": 22.88,
+      "financial_result": 29.12,
       "assessment": "EM ACOMPANHAMENTO",
       "trailing_active": false,
       "method_version": "v2",
@@ -6906,10 +6906,39 @@
       "method_version": "v2"
     }
   ],
-  "updated_at": "2026-12-23T00:52:53.787553+00:00",
+  "updated_at": "2026-12-23T19:58:44.520969+00:00",
   "review_time": "18:00 America/Sao_Paulo",
   "disclaimer": "Simulação com capital de referência de R$ 1.000 por operação; sem custos, impostos ou slippage. Não representa operação executada nem garantia de resultado.",
-  "candidates": {},
+  "candidates": {
+    "AXIA3": {
+      "side": "COMPRA",
+      "confirmations": 1,
+      "first_seen": "2026-12-23T19:58:44.520969+00:00",
+      "last_bar": 1798055019,
+      "last_seen": "2026-12-23T19:58:44.520969+00:00"
+    },
+    "PRIO3": {
+      "side": "VENDA",
+      "confirmations": 1,
+      "first_seen": "2026-12-23T19:58:44.520969+00:00",
+      "last_bar": 1798055012,
+      "last_seen": "2026-12-23T19:58:44.520969+00:00"
+    },
+    "HAPV3": {
+      "side": "VENDA",
+      "confirmations": 1,
+      "first_seen": "2026-12-23T19:58:44.520969+00:00",
+      "last_bar": 1798055006,
+      "last_seen": "2026-12-23T19:58:44.520969+00:00"
+    },
+    "ORVR3": {
+      "side": "VENDA",
+      "confirmations": 1,
+      "first_seen": "2026-12-23T19:58:44.520969+00:00",
+      "last_bar": 1798055008,
+      "last_seen": "2026-12-23T19:58:44.520969+00:00"
+    }
+  },
   "signal_log": [
     {
       "key": "VALE3:COMPRA:1789153200",
@@ -10188,6 +10217,50 @@
       "buy_strength": 78,
       "sell_strength": 0,
       "daily_thesis_date": 1797552000
+    },
+    {
+      "key": "AXIA3:COMPRA:1798055019",
+      "ticker": "AXIA3",
+      "side": "COMPRA",
+      "bar_time": 1798055019,
+      "observed_at": "2026-12-23T19:58:44.520969+00:00",
+      "price": 49.59,
+      "buy_strength": 78,
+      "sell_strength": 0,
+      "daily_thesis_date": 1797897600
+    },
+    {
+      "key": "PRIO3:VENDA:1798055012",
+      "ticker": "PRIO3",
+      "side": "VENDA",
+      "bar_time": 1798055012,
+      "observed_at": "2026-12-23T19:58:44.520969+00:00",
+      "price": 56.3,
+      "buy_strength": 6,
+      "sell_strength": 75,
+      "daily_thesis_date": 1797897600
+    },
+    {
+      "key": "HAPV3:VENDA:1798055006",
+      "ticker": "HAPV3",
+      "side": "VENDA",
+      "bar_time": 1798055006,
+      "observed_at": "2026-12-23T19:58:44.520969+00:00",
+      "price": 5.31,
+      "buy_strength": 0,
+      "sell_strength": 87,
+      "daily_thesis_date": 1797897600
+    },
+    {
+      "key": "ORVR3:VENDA:1798055008",
+      "ticker": "ORVR3",
+      "side": "VENDA",
+      "bar_time": 1798055008,
+      "observed_at": "2026-12-23T19:58:44.520969+00:00",
+      "price": 17.93,
+      "buy_strength": 0,
+      "sell_strength": 81,
+      "daily_thesis_date": 1797897600
     }
   ],
   "performance": {
@@ -10197,7 +10270,7 @@
     "correct": 13,
     "incorrect": 16,
     "realized_result": 142.02,
-    "open_result": 120.64,
+    "open_result": 126.88,
     "legacy_operations": 31
   },
   "methodology": "v2: tese diária congelada, dois candles horários consecutivos e cooldown de 72 horas"
