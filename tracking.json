@@ -6926,7 +6926,7 @@
       "method_version": "v2"
     }
   ],
-  "updated_at": "2026-12-25T00:58:44.254703+00:00",
+  "updated_at": "2026-12-25T19:51:55.466797+00:00",
   "review_time": "18:00 America/Sao_Paulo",
   "disclaimer": "Simulação com capital de referência de R$ 1.000 por operação; sem custos, impostos ou slippage. Não representa operação executada nem garantia de resultado.",
   "candidates": {
@@ -6935,14 +6935,14 @@
       "confirmations": 2,
       "first_seen": "2026-12-23T19:58:44.520969+00:00",
       "last_bar": 1798056000,
-      "last_seen": "2026-12-25T00:58:44.254703+00:00"
+      "last_seen": "2026-12-25T19:51:55.466797+00:00"
     },
     "FLRY3": {
       "side": "VENDA",
       "confirmations": 1,
       "first_seen": "2026-12-24T01:00:35.732814+00:00",
       "last_bar": 1798056000,
-      "last_seen": "2026-12-25T00:58:44.254703+00:00"
+      "last_seen": "2026-12-25T19:51:55.466797+00:00"
     }
   },
   "signal_log": [
