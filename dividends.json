@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:58:44.252494+00:00",
+  "updated_at": "2026-12-26T00:44:52.774479+00:00",
   "items": [
     {
       "ticker": "ALOS3",
@@ -341,102 +341,6 @@
         {
           "date": "2026-12-22",
           "amount": 1.187328
-        }
-      ],
-      "source": "Yahoo Finance — eventos de dividendos"
-    },
-    {
-      "ticker": "CMIG4",
-      "company": "CEMIG",
-      "price": 10.87,
-      "amount_per_share_12m": 1.1071,
-      "yield_12m": 10.18,
-      "cadence": "bimestral",
-      "payments_12m": 6,
-      "last_payment": {
-        "date": "2026-12-23",
-        "amount": 0.113597
-      },
-      "history": [
-        {
-          "date": "2023-06-26",
-          "amount": 0.14916
-        },
-        {
-          "date": "2023-09-26",
-          "amount": 0.14611
-        },
-        {
-          "date": "2023-12-22",
-          "amount": 0.462324
-        },
-        {
-          "date": "2024-03-27",
-          "amount": 0.135051
-        },
-        {
-          "date": "2024-04-30",
-          "amount": 0.18636
-        },
-        {
-          "date": "2024-06-24",
-          "amount": 0.150212
-        },
-        {
-          "date": "2024-08-26",
-          "amount": 0.49636
-        },
-        {
-          "date": "2024-09-24",
-          "amount": 0.165202
-        },
-        {
-          "date": "2024-12-26",
-          "amount": 0.195808
-        },
-        {
-          "date": "2025-03-26",
-          "amount": 0.189118
-        },
-        {
-          "date": "2025-05-02",
-          "amount": 0.658812
-        },
-        {
-          "date": "2025-06-24",
-          "amount": 0.208607
-        },
-        {
-          "date": "2025-09-30",
-          "amount": 0.211396
-        },
-        {
-          "date": "2025-12-23",
-          "amount": 0.145875
-        },
-        {
-          "date": "2025-12-26",
-          "amount": 0.236803
-        },
-        {
-          "date": "2026-03-25",
-          "amount": 0.23
-        },
-        {
-          "date": "2026-05-04",
-          "amount": 0.236356
-        },
-        {
-          "date": "2026-06-24",
-          "amount": 0.220405
-        },
-        {
-          "date": "2026-09-23",
-          "amount": 0.069913
-        },
-        {
-          "date": "2026-12-23",
-          "amount": 0.113597
         }
       ],
       "source": "Yahoo Finance — eventos de dividendos"
@@ -981,6 +885,102 @@
         {
           "date": "2026-11-17",
           "amount": 1.056108
+        }
+      ],
+      "source": "Yahoo Finance — eventos de dividendos"
+    },
+    {
+      "ticker": "CMIG4",
+      "company": "CEMIG",
+      "price": 10.87,
+      "amount_per_share_12m": 0.8703,
+      "yield_12m": 8.01,
+      "cadence": "bimestral",
+      "payments_12m": 5,
+      "last_payment": {
+        "date": "2026-12-23",
+        "amount": 0.113597
+      },
+      "history": [
+        {
+          "date": "2023-06-26",
+          "amount": 0.14916
+        },
+        {
+          "date": "2023-09-26",
+          "amount": 0.14611
+        },
+        {
+          "date": "2023-12-22",
+          "amount": 0.462324
+        },
+        {
+          "date": "2024-03-27",
+          "amount": 0.135051
+        },
+        {
+          "date": "2024-04-30",
+          "amount": 0.18636
+        },
+        {
+          "date": "2024-06-24",
+          "amount": 0.150212
+        },
+        {
+          "date": "2024-08-26",
+          "amount": 0.49636
+        },
+        {
+          "date": "2024-09-24",
+          "amount": 0.165202
+        },
+        {
+          "date": "2024-12-26",
+          "amount": 0.195808
+        },
+        {
+          "date": "2025-03-26",
+          "amount": 0.189118
+        },
+        {
+          "date": "2025-05-02",
+          "amount": 0.658812
+        },
+        {
+          "date": "2025-06-24",
+          "amount": 0.208607
+        },
+        {
+          "date": "2025-09-30",
+          "amount": 0.211396
+        },
+        {
+          "date": "2025-12-23",
+          "amount": 0.145875
+        },
+        {
+          "date": "2025-12-26",
+          "amount": 0.236803
+        },
+        {
+          "date": "2026-03-25",
+          "amount": 0.23
+        },
+        {
+          "date": "2026-05-04",
+          "amount": 0.236356
+        },
+        {
+          "date": "2026-06-24",
+          "amount": 0.220405
+        },
+        {
+          "date": "2026-09-23",
+          "amount": 0.069913
+        },
+        {
+          "date": "2026-12-23",
+          "amount": 0.113597
         }
       ],
       "source": "Yahoo Finance — eventos de dividendos"
