@@ -6926,7 +6926,7 @@
       "method_version": "v2"
     }
   ],
-  "updated_at": "2026-12-31T20:56:12.843024+00:00",
+  "updated_at": "2027-01-01T21:21:02.289349+00:00",
   "review_time": "18:00 America/Sao_Paulo",
   "disclaimer": "Simulação com capital de referência de R$ 1.000 por operação; sem custos, impostos ou slippage. Não representa operação executada nem garantia de resultado.",
   "candidates": {
@@ -6935,14 +6935,14 @@
       "confirmations": 1,
       "first_seen": "2026-12-30T20:47:10.346451+00:00",
       "last_bar": 1798660800,
-      "last_seen": "2026-12-31T20:56:12.843024+00:00"
+      "last_seen": "2027-01-01T21:21:02.289349+00:00"
     },
     "RADL3": {
       "side": "VENDA",
       "confirmations": 1,
       "first_seen": "2026-12-31T01:26:30.278997+00:00",
       "last_bar": 1798660800,
-      "last_seen": "2026-12-31T20:56:12.843024+00:00"
+      "last_seen": "2027-01-01T21:21:02.289349+00:00"
     }
   },
   "signal_log": [
